@@ -13,12 +13,13 @@ header { padding: 1.8rem 3rem; display: flex; justify-content: space-between; al
 .site-title { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 1.4rem; }
 nav { display: flex; gap: 2rem; align-items: center; font-size: 0.88rem; }
 main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 4rem 3rem; }
-.hero { text-align: center; max-width: 540px; }
-.hero-photo { width: 220px; height: 220px; border-radius: 50%; overflow: hidden; margin: 0 auto 2rem; }
-.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
-.hero h1 { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 2rem; font-weight: normal; margin-bottom: 1rem; }
-.hero p { font-size: 0.9rem; color: #666; line-height: 1.7; margin-bottom: 2rem; }
-.hero a.cta { font-size: 0.82rem; border-bottom: 1px solid #111; padding-bottom: 2px; }
+.hero { display: flex; gap: 4rem; align-items: flex-start; max-width: 860px; width: 100%; }
+.hero-photo { flex-shrink: 0; width: 280px; }
+.hero-photo img { width: 100%; display: block; }
+.hero-text { flex: 1; }
+.hero-text h1 { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 1.8rem; font-weight: normal; margin-bottom: 1.4rem; }
+.hero-text p { font-size: 0.88rem; color: #444; line-height: 1.8; margin-bottom: 1rem; }
+.hero-text a.cta { display: inline-block; margin-top: 1rem; font-size: 0.82rem; border-bottom: 1px solid #111; padding-bottom: 2px; }
 footer { border-top: 1px solid #ddd; padding: 1.5rem 3rem; font-size: 0.78rem; color: #aaa; }
 </style>
 </head>
@@ -32,9 +33,13 @@ footer { border-top: 1px solid #ddd; padding: 1.5rem 3rem; font-size: 0.78rem; c
 <div class="hero-photo">
   <img src="diana-meridi_2.jpg" alt="Diana Meridi">
 </div>
+<div class="hero-text">
 <h1>Diana Meridi</h1>
-<p>Visual artist working at the intersection of technology, consciousness, and the metaphysical.</p>
+<p>Diana Meridi is a video artist whose work traverses two distinct realms: one characterized by the creation of internal universes through the medium of video, populated by fictional characters and imbued with elements of mysticism, fantasy, and the occult \\</p>
+<p>///alongside this, Meridi explores innovative artistic techniques grounded in the tangible reality around us, examining how imagery and environment intertwine to create compelling narratives. A recurring motif in her work is the eye, a symbol of divinity, control, and transcendence, representing a higher power that subtly influences our existence</p>
+<p>/// this symbol reflects her deep curiosity about the hidden truths that lie beneath the surface of reality, guiding her artistic inquiry into the ineffable presence of the divine in everyday life. Through her art, Meridi invites viewers to ponder the unseen forces that shape our world \\</p>
 <a href="portfolio.html" class="cta">View Portfolio</a>
+</div>
 </div>
 </main>
 <footer>© Diana Meridi</footer>
