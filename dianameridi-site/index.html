@@ -14,6 +14,8 @@ header { padding: 1.8rem 3rem; display: flex; justify-content: space-between; al
 nav { display: flex; gap: 2rem; align-items: center; font-size: 0.88rem; }
 main { flex: 1; display: flex; align-items: center; justify-content: center; padding: 4rem 3rem; }
 .hero { text-align: center; max-width: 540px; }
+.hero-photo { width: 220px; height: 220px; border-radius: 50%; overflow: hidden; margin: 0 auto 2rem; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
 .hero h1 { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 2rem; font-weight: normal; margin-bottom: 1rem; }
 .hero p { font-size: 0.9rem; color: #666; line-height: 1.7; margin-bottom: 2rem; }
 .hero a.cta { font-size: 0.82rem; border-bottom: 1px solid #111; padding-bottom: 2px; }
@@ -22,15 +24,18 @@ footer { border-top: 1px solid #ddd; padding: 1.5rem 3rem; font-size: 0.78rem; c
 </head>
 <body>
 <header>
-  <a href="index.html" class="site-title">Diana Meridi</a>
-  <nav><a href="portfolio.html">Portfolio</a><a href="bio.html">bio</a><a href="contact.html">Contact</a></nav>
+<a href="index.html" class="site-title">Diana Meridi</a>
+<nav><a href="portfolio.html">Portfolio</a><a href="bio.html">bio</a><a href="contact.html">Contact</a></nav>
 </header>
 <main>
-  <div class="hero">
-    <h1>Diana Meridi</h1>
-    <p>Visual artist working at the intersection of technology, consciousness, and the metaphysical.</p>
-    <a href="portfolio.html" class="cta">View Portfolio</a>
-  </div>
+<div class="hero">
+<div class="hero-photo">
+  <img src="diana-meridi_2.jpg" alt="Diana Meridi">
+</div>
+<h1>Diana Meridi</h1>
+<p>Visual artist working at the intersection of technology, consciousness, and the metaphysical.</p>
+<a href="portfolio.html" class="cta">View Portfolio</a>
+</div>
 </main>
 <footer>© Diana Meridi</footer>
 </body>
